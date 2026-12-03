@@ -1,0 +1,16 @@
+{
+  "name": "sparkdynamic",
+  "owner": {
+    "name": "SparkDynamic"
+  },
+  "metadata": {
+    "description": "Claude Code plugins from SparkDynamic."
+  },
+  "plugins": [
+    {
+      "name": "pricelist",
+      "source": "./plugins/pricelist",
+      "description": "Skills for working on the reseller price list through the help desk's MCP tools: merging a SharePoint sync conflict, loading a vendor's new price list, reviewing exchange rates."
+    }
+  ]
+}

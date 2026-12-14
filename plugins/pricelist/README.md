@@ -6,6 +6,7 @@ Skills for Claude Code that drive the price-list MCP tools of SparkDynamic's hel
 |---|---|
 | `merge-sync-conflict` | The SharePoint workbook and the app both changed and the sync reports a conflict |
 | `load-vendor-price-list` | A vendor sent a new price list (PDF, xlsx, csv) |
+| `schedule-price-change` | A vendor's price list or price change arrived in a help-desk conversation: `/pricelist:schedule-price-change <conversation id> [yyyy-MM-dd]`, the command in the conversation's "Price list change" note |
 | `review-exchange-rates` | Checking the commercial exchange rates against the ECB and adopting a suggestion |
 
 ## Connect the help desk first
